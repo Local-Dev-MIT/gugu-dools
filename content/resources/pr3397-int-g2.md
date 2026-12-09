@@ -2,7 +2,7 @@
 content_type: resource
 description: ''
 draft: false
-file: /ol-ocw-studio-app-local/courses/gugu-dools/pr3397-int-g2.pdf
+file: /ol-ocw-studio-app-local/courses/music12-gugu-dolls-spring-2025/pr3397-int-g2.pdf
 file_type: application/pdf
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 resourcetype: Document
